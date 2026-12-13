@@ -1,0 +1,6 @@
+{
+  "name": "MyGen",
+  "description": "MyGen: chat, code, images, no-code apps, presentations and research. Launching 7 February 2027.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
